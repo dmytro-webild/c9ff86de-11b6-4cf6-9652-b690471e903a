@@ -69,7 +69,7 @@ export default function LandingPage() {
           href: "tel:3195597979",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/professional-business-dashboard-showing--1776660905608-35fac97f.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/professional-business-dashboard-showing--1776660905608-35fac97f.png?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -79,7 +79,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="Your Growth Is Our Goal"
       description="We specialize in helping small, local businesses gain an unfair advantage online. Our websites are built for speed, simplicity, and results. Stop worrying about your outdated site and start focusing on your revenue."
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/creative-web-design-agency-workspace-min-1776660917083-4024a6f3.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/creative-web-design-agency-workspace-min-1776660917083-4024a6f3.png?_wi=1"
     />
   </div>
 
@@ -100,7 +100,7 @@ export default function LandingPage() {
             imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/close-up-of-a-responsive-website-design--1776660963407-33966f15.png",
             imageAlt: "Lead Flow 2",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/professional-business-dashboard-showing--1776660905608-35fac97f.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/professional-business-dashboard-showing--1776660905608-35fac97f.png?_wi=2",
           imageAlt: "Close up of a responsive website design on a tablet screen, showing local business service page, cle",
         },
         {
@@ -114,7 +114,7 @@ export default function LandingPage() {
             imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/close-up-of-a-responsive-website-design--1776660984860-98ff8e8a.png",
             imageAlt: "Modern Presence 2",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/creative-web-design-agency-workspace-min-1776660917083-4024a6f3.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/creative-web-design-agency-workspace-min-1776660917083-4024a6f3.png?_wi=2",
           imageAlt: "Close up of a responsive website design on a tablet screen, showing local business service page, cle",
         },
         {
@@ -128,7 +128,7 @@ export default function LandingPage() {
             imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/close-up-of-a-responsive-website-design--1776661005927-e9d622cc.png",
             imageAlt: "Loading Speed 2",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/high-quality-mockups-of-modern-professio-1776660937956-ec321557.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/high-quality-mockups-of-modern-professio-1776660937956-ec321557.png?_wi=1",
           imageAlt: "Close up of a responsive website design on a tablet screen, showing local business service page, cle",
         },
       ]}
@@ -150,7 +150,7 @@ export default function LandingPage() {
           name: "Pressure Washing Hub",
           price: "$1,500",
           variant: "Pro Package",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/high-quality-mockups-of-modern-professio-1776660937956-ec321557.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/high-quality-mockups-of-modern-professio-1776660937956-ec321557.png?_wi=2",
         },
         {
           id: "p2",
