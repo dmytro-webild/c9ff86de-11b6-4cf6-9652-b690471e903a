@@ -217,7 +217,7 @@ export default function LandingPage() {
         name: "message",        placeholder: "Tell us about your goals",        rows: 4,
       }}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3ASKfamyPDmrVf3DvpVx0LGX0ZW/minimalist-sleek-dark-themed-background--1776660954286-6e0ebc7c.png"
-      buttonText="Book Your Free Call"
+      buttonText="Get My Free Strategy Session"
     />
   </div>
 
